@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" font-family="system-ui, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<style>
+@media (prefers-color-scheme: dark){.bg{fill:#1a1a19}.t{fill:#f0efec}.t2{fill:#c3c2b7}.ax{stroke:#c3c2b7}.g{stroke:#3a3936}.s1{fill:#3987e5}.s2{fill:#d95926}.ln{stroke:#f0efec}}
+.m:hover{opacity:.7}
+</style>
+<title id="t">홀수 칸만 오차가 텐트를 그린다</title>
+<desc id="d">102500~102999. 칸마다 반올림 전 오차 e(8번째 자리 단위)가 들어갈 수 있는 범위를 창별로 겹친 것. 홀수(20칸 창)는 크게 오르내리고 짝수(50칸 창)는 0 둘레에 붙어 있다. 점선은 기울기 +k, −k 직선.</desc>
+<rect class="bg" fill="#fcfcfb" width="680" height="380"/>
+<text class="t" fill="#0b0b0b" x="64" y="24" font-size="15" font-weight="600">102,500–102,999: 홀수 칸만 오차가 오르내린다</text>
+<text class="t2" fill="#52514e" x="64" y="44">반올림 전 오차 e 가 들어갈 수 있는 범위 (8번째 자리 단위) · 막대 = 창 안 모든 칸과 맞는 범위</text>
+<text class="t2" fill="#52514e" x="64" y="60">점선: 기울기 ±k 직선, k = 로그 차분이 한 칸마다 줄어드는 양 ≈ 0.0042</text>
+<line class="g" stroke="#e4e3df" x1="64" x2="656" y1="309.2" y2="309.2"/>
+<text class="t2" fill="#52514e" x="56" y="313.2" text-anchor="end">-0.5</text>
+<line class="ax" stroke="#52514e" x1="64" x2="656" y1="215.4" y2="215.4"/>
+<text class="t2" fill="#52514e" x="56" y="219.4" text-anchor="end">+0.0</text>
+<line class="g" stroke="#e4e3df" x1="64" x2="656" y1="121.5" y2="121.5"/>
+<text class="t2" fill="#52514e" x="56" y="125.5" text-anchor="end">+0.5</text>
+<text class="t2" fill="#52514e" x="64.0" y="346" text-anchor="middle">102,500</text>
+<text class="t2" fill="#52514e" x="182.4" y="346" text-anchor="middle">102,600</text>
+<text class="t2" fill="#52514e" x="300.8" y="346" text-anchor="middle">102,700</text>
+<text class="t2" fill="#52514e" x="419.2" y="346" text-anchor="middle">102,800</text>
+<text class="t2" fill="#52514e" x="537.6" y="346" text-anchor="middle">102,900</text>
+<text class="t2" fill="#52514e" x="656.0" y="346" text-anchor="middle">103,000</text>
+<text class="t2" fill="#52514e" x="360.0" y="370" text-anchor="middle">n</text>
+<rect class="m s2" fill="#eb6834" x="66.0" y="195.2" width="55.2" height="51.1" rx="2"><title>짝수 102,500–102,549 (14칸): e ∈ [-0.16, +0.11]</title></rect>
+<rect class="m s2" fill="#eb6834" x="125.2" y="210.3" width="55.2" height="14.8" rx="2"><title>짝수 102,550–102,599 (14칸): e ∈ [-0.05, +0.03]</title></rect>
+<rect class="m s2" fill="#eb6834" x="184.4" y="203.5" width="55.2" height="15.4" rx="2"><title>짝수 102,600–102,649 (23칸): e ∈ [-0.02, +0.06]</title></rect>
+<rect class="m s2" fill="#eb6834" x="243.6" y="193.9" width="55.2" height="26.7" rx="2"><title>짝수 102,650–102,699 (20칸): e ∈ [-0.03, +0.11]</title></rect>
+<rect class="m s2" fill="#eb6834" x="302.8" y="210.7" width="55.2" height="14.9" rx="2"><title>짝수 102,700–102,749 (19칸): e ∈ [-0.05, +0.02]</title></rect>
+<rect class="m s2" fill="#eb6834" x="362.0" y="209.2" width="55.2" height="4.8" rx="2"><title>짝수 102,750–102,799 (20칸): e ∈ [+0.01, +0.03]</title></rect>
+<rect class="m s2" fill="#eb6834" x="421.2" y="209.0" width="55.2" height="12.0" rx="2"><title>짝수 102,800–102,849 (25칸): e ∈ [-0.03, +0.03]</title></rect>
+<rect class="m s2" fill="#eb6834" x="480.4" y="201.9" width="55.2" height="17.6" rx="2"><title>짝수 102,850–102,899 (23칸): e ∈ [-0.02, +0.07]</title></rect>
+<rect class="m s2" fill="#eb6834" x="539.6" y="210.9" width="55.2" height="7.7" rx="2"><title>짝수 102,900–102,949 (22칸): e ∈ [-0.02, +0.02]</title></rect>
+<rect class="m s2" fill="#eb6834" x="598.8" y="208.3" width="55.2" height="12.0" rx="2"><title>짝수 102,950–102,999 (25칸): e ∈ [-0.03, +0.04]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="65.0" y="166.4" width="21.7" height="21.1" rx="2"><title>홀수 102,500–102,519 (7칸): e ∈ [+0.15, +0.26]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="88.7" y="118.7" width="21.7" height="32.4" rx="2"><title>홀수 102,520–102,539 (8칸): e ∈ [+0.34, +0.52]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="112.4" y="116.5" width="21.7" height="162.1" rx="2"><title>홀수 102,540–102,559 (4칸): e ∈ [-0.34, +0.53]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="136.0" y="140.2" width="21.7" height="45.1" rx="2"><title>홀수 102,560–102,579 (6칸): e ∈ [+0.16, +0.40]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="159.7" y="116.3" width="21.7" height="112.0" rx="2"><title>홀수 102,580–102,599 (4칸): e ∈ [-0.07, +0.53]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="207.1" y="240.3" width="21.7" height="6.1" rx="2"><title>홀수 102,620–102,639 (8칸): e ∈ [-0.17, -0.13]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="230.8" y="207.6" width="21.7" height="26.6" rx="2"><title>홀수 102,640–102,659 (9칸): e ∈ [-0.10, +0.04]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="254.4" y="159.2" width="21.7" height="156.1" rx="2"><title>홀수 102,660–102,679 (8칸): e ∈ [-0.53, +0.30]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="278.1" y="178.2" width="21.7" height="30.8" rx="2"><title>홀수 102,680–102,699 (9칸): e ∈ [+0.03, +0.20]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="301.8" y="173.3" width="21.7" height="22.6" rx="2"><title>홀수 102,700–102,719 (9칸): e ∈ [+0.10, +0.22]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="325.5" y="131.5" width="21.7" height="69.8" rx="2"><title>홀수 102,720–102,739 (8칸): e ∈ [+0.08, +0.45]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="349.2" y="125.9" width="21.7" height="43.8" rx="2"><title>홀수 102,740–102,759 (8칸): e ∈ [+0.24, +0.48]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="372.8" y="133.2" width="21.7" height="23.5" rx="2"><title>홀수 102,760–102,779 (8칸): e ∈ [+0.31, +0.44]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="396.5" y="121.2" width="21.7" height="4.4" rx="2"><title>홀수 102,780–102,799 (10칸): e ∈ [+0.48, +0.50]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="420.2" y="118.8" width="21.7" height="34.6" rx="2"><title>홀수 102,800–102,819 (8칸): e ∈ [+0.33, +0.51]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="443.9" y="137.4" width="21.7" height="29.2" rx="2"><title>홀수 102,820–102,839 (9칸): e ∈ [+0.26, +0.42]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="467.6" y="139.6" width="21.7" height="29.1" rx="2"><title>홀수 102,840–102,859 (10칸): e ∈ [+0.25, +0.40]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="491.2" y="162.0" width="21.7" height="38.2" rx="2"><title>홀수 102,860–102,879 (9칸): e ∈ [+0.08, +0.28]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="538.6" y="92.1" width="21.7" height="128.7" rx="2"><title>홀수 102,900–102,919 (9칸): e ∈ [-0.03, +0.66]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="562.3" y="186.0" width="21.7" height="22.5" rx="2"><title>홀수 102,920–102,939 (8칸): e ∈ [+0.04, +0.16]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="586.0" y="176.7" width="21.7" height="43.8" rx="2"><title>홀수 102,940–102,959 (10칸): e ∈ [-0.03, +0.21]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="609.6" y="226.6" width="21.7" height="73.6" rx="2"><title>홀수 102,960–102,979 (9칸): e ∈ [-0.45, -0.06]</title></rect>
+<rect class="m s1" fill="#2a78d6" x="633.3" y="184.0" width="21.7" height="31.1" rx="2"><title>홀수 102,980–102,999 (7칸): e ∈ [+0.00, +0.17]</title></rect>
+<line class="ln" stroke="#0b0b0b" x1="197.8" y1="256.7" x2="415.6" y2="114.5" stroke-width="2" stroke-dasharray="5 4"/>
+<line class="ln" stroke="#0b0b0b" x1="418.0" y1="127.2" x2="567.2" y2="224.5" stroke-width="2" stroke-dasharray="5 4"/>
+<text class="t" fill="#0b0b0b" x="177.7" y="294.2">기울기 +k</text>
+<text class="t" fill="#0b0b0b" x="513.9" y="243.5">기울기 −k</text>
+<rect class="s1" fill="#2a78d6" x="72" y="88" width="10" height="10" rx="2"/><text class="t2" fill="#52514e" x="88" y="97">홀수 칸 (20칸 창)</text>
+<rect class="s2" fill="#eb6834" x="202" y="88" width="10" height="10" rx="2"/><text class="t2" fill="#52514e" x="218" y="97">짝수 칸 (50칸 창)</text>
+</svg>
