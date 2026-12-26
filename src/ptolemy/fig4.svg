@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 320" font-family="system-ui, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<style>
+@media (prefers-color-scheme: dark){.bg{fill:#1a1a19}.t{fill:#f0efec}.t2{fill:#c3c2b7}.ok{fill:#2c2b29}.big{fill:#c3c2b7}.lk{fill:#f0efec}.na{stroke:#5f5e57}.lb{fill:#1a1a19}}
+</style>
+<title id="t">아랍과 라틴은 같은 지문을 가졌다</title>
+<desc id="d">그리스 필사본과 라틴 필사본이 갈리는 칸마다, 세 필사본에서 직접 읽은 값과 참값(반올림)의 차이.</desc>
+<rect class="bg" fill="#fff" width="700" height="320"/>
+<text class="t" fill="#1a1a19" x="20" y="28" font-size="15" font-weight="600">아랍과 라틴은 같은 지문을 가졌다</text>
+<text class="t2" fill="#5f5e57" x="20" y="48">그리스·라틴 필사본이 갈리는 21칸 · 칸마다 (읽은 값 − 참값 반올림), 1/3600 부분 단위</text>
+<text class="t2" fill="#5f5e57" x="162.6" y="81" text-anchor="middle" font-size="11">9°</text>
+<text class="t2" fill="#5f5e57" x="187.9" y="94" text-anchor="middle" font-size="11">39°</text>
+<text class="t2" fill="#5f5e57" x="213.1" y="81" text-anchor="middle" font-size="11">49°</text>
+<text class="t2" fill="#5f5e57" x="238.3" y="94" text-anchor="middle" font-size="11">64°</text>
+<text class="t2" fill="#5f5e57" x="263.6" y="81" text-anchor="middle" font-size="11">88.5°</text>
+<text class="t2" fill="#5f5e57" x="288.8" y="94" text-anchor="middle" font-size="11">89°</text>
+<text class="t2" fill="#5f5e57" x="314.0" y="81" text-anchor="middle" font-size="11">89.5°</text>
+<text class="t2" fill="#5f5e57" x="339.3" y="94" text-anchor="middle" font-size="11">97°</text>
+<text class="t2" fill="#5f5e57" x="364.5" y="81" text-anchor="middle" font-size="11">107°</text>
+<text class="t2" fill="#5f5e57" x="389.8" y="94" text-anchor="middle" font-size="11">108°</text>
+<text class="t2" fill="#5f5e57" x="415.0" y="81" text-anchor="middle" font-size="11">118.5°</text>
+<text class="t2" fill="#5f5e57" x="440.2" y="94" text-anchor="middle" font-size="11">141.5°</text>
+<text class="t2" fill="#5f5e57" x="465.5" y="81" text-anchor="middle" font-size="11">143°</text>
+<text class="t2" fill="#5f5e57" x="490.7" y="94" text-anchor="middle" font-size="11">159°</text>
+<text class="t2" fill="#5f5e57" x="516.0" y="81" text-anchor="middle" font-size="11">159.5°</text>
+<text class="t2" fill="#5f5e57" x="541.2" y="94" text-anchor="middle" font-size="11">164.5°</text>
+<text class="t2" fill="#5f5e57" x="566.4" y="81" text-anchor="middle" font-size="11">165°</text>
+<text class="t2" fill="#5f5e57" x="591.7" y="94" text-anchor="middle" font-size="11">172°</text>
+<text class="t2" fill="#5f5e57" x="616.9" y="81" text-anchor="middle" font-size="11">172.5°</text>
+<text class="t2" fill="#5f5e57" x="642.1" y="94" text-anchor="middle" font-size="11">175.5°</text>
+<text class="t2" fill="#5f5e57" x="667.4" y="81" text-anchor="middle" font-size="11">178.5°</text>
+<text class="t" fill="#1a1a19" x="20" y="122.0" font-weight="600">그리스</text>
+<text class="t2" fill="#5f5e57" x="20" y="137.0" font-size="10.5">Vat.gr.1594 · 9세기</text>
+<rect class="big" fill="#4a4944" x="152.0" y="107" width="21.2" height="34" rx="3"><title>그리스 9°: +1617</title></rect>
+<text class="lb" fill="#fff" x="162.6" y="128.0" text-anchor="middle" font-size="8">+1617</text>
+<rect class="ok" fill="#ecebe6" x="177.2" y="107" width="21.2" height="34" rx="3"><title>그리스 39°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="187.9" y="128.0" text-anchor="middle" font-size="11">0</text>
+<rect class="up" fill="#3987e5" x="202.5" y="107" width="21.2" height="34" rx="3"><title>그리스 49°: +1</title></rect>
+<text class="lt" fill="#fff" x="213.1" y="128.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="ok" fill="#ecebe6" x="227.7" y="107" width="21.2" height="34" rx="3"><title>그리스 64°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="238.3" y="128.0" text-anchor="middle" font-size="11">0</text>
+<rect class="big" fill="#4a4944" x="253.0" y="107" width="21.2" height="34" rx="3"><title>그리스 88.5°: -181</title></rect>
+<text class="lb" fill="#fff" x="263.6" y="128.0" text-anchor="middle" font-size="9.5">−181</text>
+<rect class="dn" fill="#d95926" x="278.2" y="107" width="21.2" height="34" rx="3"><title>그리스 89°: -1</title></rect>
+<text class="lt" fill="#fff" x="288.8" y="128.0" text-anchor="middle" font-size="11">−1</text>
+<rect class="ok" fill="#ecebe6" x="303.4" y="107" width="21.2" height="34" rx="3"><title>그리스 89.5°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="314.0" y="128.0" text-anchor="middle" font-size="11">0</text>
+<rect class="big" fill="#4a4944" x="328.7" y="107" width="21.2" height="34" rx="3"><title>그리스 97°: -2</title></rect>
+<text class="lb" fill="#fff" x="339.3" y="128.0" text-anchor="middle" font-size="11">−2</text>
+<rect class="up" fill="#3987e5" x="353.9" y="107" width="21.2" height="34" rx="3"><title>그리스 107°: +1</title></rect>
+<text class="lt" fill="#fff" x="364.5" y="128.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="up" fill="#3987e5" x="379.1" y="107" width="21.2" height="34" rx="3"><title>그리스 108°: +1</title></rect>
+<text class="lt" fill="#fff" x="389.8" y="128.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="big" fill="#4a4944" x="404.4" y="107" width="21.2" height="34" rx="3"><title>그리스 118.5°: -3</title></rect>
+<text class="lb" fill="#fff" x="415.0" y="128.0" text-anchor="middle" font-size="11">−3</text>
+<rect class="dn" fill="#d95926" x="429.6" y="107" width="21.2" height="34" rx="3"><title>그리스 141.5°: -1</title></rect>
+<text class="lt" fill="#fff" x="440.2" y="128.0" text-anchor="middle" font-size="11">−1</text>
+<rect class="big" fill="#4a4944" x="454.9" y="107" width="21.2" height="34" rx="3"><title>그리스 143°: -30</title></rect>
+<text class="lb" fill="#fff" x="465.5" y="128.0" text-anchor="middle" font-size="9.5">−30</text>
+<rect class="up" fill="#3987e5" x="480.1" y="107" width="21.2" height="34" rx="3"><title>그리스 159°: +1</title></rect>
+<text class="lt" fill="#fff" x="490.7" y="128.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="up" fill="#3987e5" x="505.3" y="107" width="21.2" height="34" rx="3"><title>그리스 159.5°: +1</title></rect>
+<text class="lt" fill="#fff" x="516.0" y="128.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="up" fill="#3987e5" x="530.6" y="107" width="21.2" height="34" rx="3"><title>그리스 164.5°: +1</title></rect>
+<text class="lt" fill="#fff" x="541.2" y="128.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="up" fill="#3987e5" x="555.8" y="107" width="21.2" height="34" rx="3"><title>그리스 165°: +1</title></rect>
+<text class="lt" fill="#fff" x="566.4" y="128.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="ok" fill="#ecebe6" x="581.0" y="107" width="21.2" height="34" rx="3"><title>그리스 172°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="591.7" y="128.0" text-anchor="middle" font-size="11">0</text>
+<rect class="ok" fill="#ecebe6" x="606.3" y="107" width="21.2" height="34" rx="3"><title>그리스 172.5°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="616.9" y="128.0" text-anchor="middle" font-size="11">0</text>
+<rect class="ok" fill="#ecebe6" x="631.5" y="107" width="21.2" height="34" rx="3"><title>그리스 175.5°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="642.1" y="128.0" text-anchor="middle" font-size="11">0</text>
+<rect class="up" fill="#3987e5" x="656.8" y="107" width="21.2" height="34" rx="3"><title>그리스 178.5°: +1</title></rect>
+<text class="lt" fill="#fff" x="667.4" y="128.0" text-anchor="middle" font-size="11">+1</text>
+<text class="t" fill="#1a1a19" x="20" y="162.0" font-weight="600">아랍</text>
+<text class="t2" fill="#5f5e57" x="20" y="177.0" font-size="10.5">Isḥāq–Thābit · 튀니스 사본</text>
+<rect class="ok" fill="#ecebe6" x="152.0" y="147" width="21.2" height="34" rx="3"><title>아랍 9°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="162.6" y="168.0" text-anchor="middle" font-size="11">0</text>
+<rect class="dn" fill="#d95926" x="177.2" y="147" width="21.2" height="34" rx="3"><title>아랍 39°: -1</title></rect>
+<text class="lt" fill="#fff" x="187.9" y="168.0" text-anchor="middle" font-size="11">−1</text>
+<rect class="up" fill="#3987e5" x="202.5" y="147" width="21.2" height="34" rx="3"><title>아랍 49°: +1</title></rect>
+<text class="lt" fill="#fff" x="213.1" y="168.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="up" fill="#3987e5" x="227.7" y="147" width="21.2" height="34" rx="3"><title>아랍 64°: +1</title></rect>
+<text class="lt" fill="#fff" x="238.3" y="168.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="up" fill="#3987e5" x="253.0" y="147" width="21.2" height="34" rx="3"><title>아랍 88.5°: +1</title></rect>
+<text class="lt" fill="#fff" x="263.6" y="168.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="up" fill="#3987e5" x="278.2" y="147" width="21.2" height="34" rx="3"><title>아랍 89°: +1</title></rect>
+<text class="lt" fill="#fff" x="288.8" y="168.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="up" fill="#3987e5" x="303.4" y="147" width="21.2" height="34" rx="3"><title>아랍 89.5°: +1</title></rect>
+<text class="lt" fill="#fff" x="314.0" y="168.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="ok" fill="#ecebe6" x="328.7" y="147" width="21.2" height="34" rx="3"><title>아랍 97°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="339.3" y="168.0" text-anchor="middle" font-size="11">0</text>
+<rect class="ok" fill="#ecebe6" x="353.9" y="147" width="21.2" height="34" rx="3"><title>아랍 107°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="364.5" y="168.0" text-anchor="middle" font-size="11">0</text>
+<rect class="na" fill="none" stroke="#c3c2b7" stroke-dasharray="3 3" x="379.1" y="147" width="21.2" height="34" rx="3"><title>아랍 108°: 안 읽음/못 읽음</title></rect>
+<rect class="ok" fill="#ecebe6" x="404.4" y="147" width="21.2" height="34" rx="3"><title>아랍 118.5°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="415.0" y="168.0" text-anchor="middle" font-size="11">0</text>
+<rect class="up" fill="#3987e5" x="429.6" y="147" width="21.2" height="34" rx="3"><title>아랍 141.5°: +1</title></rect>
+<text class="lt" fill="#fff" x="440.2" y="168.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="na" fill="none" stroke="#c3c2b7" stroke-dasharray="3 3" x="454.9" y="147" width="21.2" height="34" rx="3"><title>아랍 143°: 안 읽음/못 읽음</title></rect>
+<rect class="ok" fill="#ecebe6" x="480.1" y="147" width="21.2" height="34" rx="3"><title>아랍 159°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="490.7" y="168.0" text-anchor="middle" font-size="11">0</text>
+<rect class="ok" fill="#ecebe6" x="505.3" y="147" width="21.2" height="34" rx="3"><title>아랍 159.5°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="516.0" y="168.0" text-anchor="middle" font-size="11">0</text>
+<rect class="ok" fill="#ecebe6" x="530.6" y="147" width="21.2" height="34" rx="3"><title>아랍 164.5°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="541.2" y="168.0" text-anchor="middle" font-size="11">0</text>
+<rect class="ok" fill="#ecebe6" x="555.8" y="147" width="21.2" height="34" rx="3"><title>아랍 165°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="566.4" y="168.0" text-anchor="middle" font-size="11">0</text>
+<rect class="na" fill="none" stroke="#c3c2b7" stroke-dasharray="3 3" x="581.0" y="147" width="21.2" height="34" rx="3"><title>아랍 172°: 안 읽음/못 읽음</title></rect>
+<rect class="up" fill="#3987e5" x="606.3" y="147" width="21.2" height="34" rx="3"><title>아랍 172.5°: +1</title></rect>
+<text class="lt" fill="#fff" x="616.9" y="168.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="na" fill="none" stroke="#c3c2b7" stroke-dasharray="3 3" x="631.5" y="147" width="21.2" height="34" rx="3"><title>아랍 175.5°: 안 읽음/못 읽음</title></rect>
+<rect class="ok" fill="#ecebe6" x="656.8" y="147" width="21.2" height="34" rx="3"><title>아랍 178.5°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="667.4" y="168.0" text-anchor="middle" font-size="11">0</text>
+<text class="t" fill="#1a1a19" x="20" y="202.0" font-weight="600">라틴</text>
+<text class="t2" fill="#5f5e57" x="20" y="217.0" font-size="10.5">Vat.lat.2057 · 12세기</text>
+<rect class="ok" fill="#ecebe6" x="152.0" y="187" width="21.2" height="34" rx="3"><title>라틴 9°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="162.6" y="208.0" text-anchor="middle" font-size="11">0</text>
+<rect class="dn" fill="#d95926" x="177.2" y="187" width="21.2" height="34" rx="3"><title>라틴 39°: -1</title></rect>
+<text class="lt" fill="#fff" x="187.9" y="208.0" text-anchor="middle" font-size="11">−1</text>
+<rect class="big" fill="#4a4944" x="202.5" y="187" width="21.2" height="34" rx="3"><title>라틴 49°: +2</title></rect>
+<text class="lb" fill="#fff" x="213.1" y="208.0" text-anchor="middle" font-size="11">+2</text>
+<rect class="up" fill="#3987e5" x="227.7" y="187" width="21.2" height="34" rx="3"><title>라틴 64°: +1</title></rect>
+<text class="lt" fill="#fff" x="238.3" y="208.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="up" fill="#3987e5" x="253.0" y="187" width="21.2" height="34" rx="3"><title>라틴 88.5°: +1</title></rect>
+<text class="lt" fill="#fff" x="263.6" y="208.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="up" fill="#3987e5" x="278.2" y="187" width="21.2" height="34" rx="3"><title>라틴 89°: +1</title></rect>
+<text class="lt" fill="#fff" x="288.8" y="208.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="up" fill="#3987e5" x="303.4" y="187" width="21.2" height="34" rx="3"><title>라틴 89.5°: +1</title></rect>
+<text class="lt" fill="#fff" x="314.0" y="208.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="ok" fill="#ecebe6" x="328.7" y="187" width="21.2" height="34" rx="3"><title>라틴 97°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="339.3" y="208.0" text-anchor="middle" font-size="11">0</text>
+<rect class="ok" fill="#ecebe6" x="353.9" y="187" width="21.2" height="34" rx="3"><title>라틴 107°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="364.5" y="208.0" text-anchor="middle" font-size="11">0</text>
+<rect class="ok" fill="#ecebe6" x="379.1" y="187" width="21.2" height="34" rx="3"><title>라틴 108°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="389.8" y="208.0" text-anchor="middle" font-size="11">0</text>
+<rect class="ok" fill="#ecebe6" x="404.4" y="187" width="21.2" height="34" rx="3"><title>라틴 118.5°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="415.0" y="208.0" text-anchor="middle" font-size="11">0</text>
+<rect class="up" fill="#3987e5" x="429.6" y="187" width="21.2" height="34" rx="3"><title>라틴 141.5°: +1</title></rect>
+<text class="lt" fill="#fff" x="440.2" y="208.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="ok" fill="#ecebe6" x="454.9" y="187" width="21.2" height="34" rx="3"><title>라틴 143°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="465.5" y="208.0" text-anchor="middle" font-size="11">0</text>
+<rect class="big" fill="#4a4944" x="480.1" y="187" width="21.2" height="34" rx="3"><title>라틴 159°: -60</title></rect>
+<text class="lb" fill="#fff" x="490.7" y="208.0" text-anchor="middle" font-size="9.5">−60</text>
+<rect class="ok" fill="#ecebe6" x="505.3" y="187" width="21.2" height="34" rx="3"><title>라틴 159.5°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="516.0" y="208.0" text-anchor="middle" font-size="11">0</text>
+<rect class="ok" fill="#ecebe6" x="530.6" y="187" width="21.2" height="34" rx="3"><title>라틴 164.5°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="541.2" y="208.0" text-anchor="middle" font-size="11">0</text>
+<rect class="ok" fill="#ecebe6" x="555.8" y="187" width="21.2" height="34" rx="3"><title>라틴 165°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="566.4" y="208.0" text-anchor="middle" font-size="11">0</text>
+<rect class="up" fill="#3987e5" x="581.0" y="187" width="21.2" height="34" rx="3"><title>라틴 172°: +1</title></rect>
+<text class="lt" fill="#fff" x="591.7" y="208.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="up" fill="#3987e5" x="606.3" y="187" width="21.2" height="34" rx="3"><title>라틴 172.5°: +1</title></rect>
+<text class="lt" fill="#fff" x="616.9" y="208.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="up" fill="#3987e5" x="631.5" y="187" width="21.2" height="34" rx="3"><title>라틴 175.5°: +1</title></rect>
+<text class="lt" fill="#fff" x="642.1" y="208.0" text-anchor="middle" font-size="11">+1</text>
+<rect class="ok" fill="#ecebe6" x="656.8" y="187" width="21.2" height="34" rx="3"><title>라틴 178.5°: +0</title></rect>
+<text class="lk" fill="#1a1a19" x="667.4" y="208.0" text-anchor="middle" font-size="11">0</text>
+<text class="t2" fill="#5f5e57" x="20" y="254">0 = 맞음 · 파랑 +1 · 주황 −1 · 회색 = ±2 이상(대개 글자를 잘못 베낀 것) · 점선 = 안 읽었거나 얼룩</text>
+<text class="t2" fill="#5f5e57" x="20" y="274">아랍은 읽은 칸의 거의 전부가 라틴과 같은 색 → 라틴의 끝자리 틀림은 아랍 전통에 이미 있었다. 49° 만 아랍 = 그리스.</text>
+</svg>
